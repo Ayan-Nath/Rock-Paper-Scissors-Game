@@ -1,3 +1,4 @@
 # Rock-Paper-Scissors-Game
-This is a basic Rock Paper Scissors Game using HTML_CSS_JS
+This is a simple Rock Paper Scissors game using HTML,CSS,JS
+<br>
 Author-Ayan Nath
